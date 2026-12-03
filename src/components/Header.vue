@@ -2,13 +2,6 @@
   <header class="zjs-header flex_between pd_sm mb_xs text_nowrap">
     <h3 class="zjs-htitle mg_0 fw_bold">
       {{ t('header.zjsTitle') }}
-      <span class="fs_6">
-        [
-        <a class="hd-old-v text_dec_none hover_underline" href="https://www.zjson.net/old">
-          {{ t('header.oldVersion') }}
-        </a>
-        ]
-      </span>
     </h3>
     <a-alert class="zjs-alert mx_sm text_center ov_hidden" :type="format.type">
       <template #message>
@@ -134,7 +127,7 @@ const format = computed(() => {
 
 let animationTimer: any = null
 const greetingDft = computed(() =>
-  locale.value === 'en' ? 'Hello, welcome to use zjson.' : '你好，欢迎使用转杰森！',
+  locale.value === 'en' ? 'Hello, welcome to use zjson.' : '你好，欢迎使用转JSON！',
 )
 const greetingWrod = ref(greetingDft.value)
 const greetingRef = ref()
@@ -192,7 +185,7 @@ const handleOpenNpm = () => {
 }
 
 const handleOpenGithub = () => {
-  window.open('https://github.com/CN-Tower/zjson', '_blank')
+  window.open('https://github.com/nanmu-self/zjson', '_blank')
 }
 </script>
 
@@ -205,9 +198,6 @@ const handleOpenGithub = () => {
   }
 }
 .zjs-header {
-  .hd-old-v {
-    color: var(--primary-color);
-  }
   .zjs-htitle,
   .zjs-hbtns {
     width: 200px;

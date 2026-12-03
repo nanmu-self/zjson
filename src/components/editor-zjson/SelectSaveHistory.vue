@@ -1,7 +1,7 @@
 <template>
   <div class="slect-history">
     <ul class="flex_col_start pd_0 mg_0 list_style_none items_stretch">
-      <li class="his-item" @click="handleLoadTpl('zjson')">ZJSON | 转杰森</li>
+      <li class="his-item" @click="handleLoadTpl('zjson')">ZJSON | 转JSON</li>
       <li class="his-item" @click="handleLoadTpl('pyUni')">Py Unicode Collections</li>
       <li class="bb_1 my_sm"></li>
       <li v-if="!saveList.length" class="text3 pd_xs">{{ t('modal.noSaved') }}</li>

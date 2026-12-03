@@ -1,37 +1,42 @@
-# ZJSON | 转杰森
+# ZJSON | 转JSON
 
-> An online JSON formatting tool.<br>
-> 一个在线JSON格式化工具
+> An online JSON formatter.<br>
+> 一个在线 JSON 格式化工具
 
-## New version | 新版本
+## Features | 功能
 
-- Supports non-standard JSON parsing and provides error prompts.
-- 支持非标准JSON解析和错误提示
-- Supports JSON escape, unescape, compression, k-v quotation mark settings, etc.
-- 支持JSON转义、反转义、压缩、键值引号设置等功能
-- Supports local archiving and opening historical archives.
-- 支持本地保存和读取
-- Supports light and dark themes and ZhCn-UsEn i18n.
-- 支持深浅双色主题和中英文国际化
-- Supports multi-task tabs.
+- Parse non-standard JSON with clear error messages.
+- 支持非标准 JSON 解析，并提供清晰的错误提示
+- Escape/unescape JSON, minify it, and configure key quoting.
+- 支持 JSON 转义、反转义、压缩，以及键值引号设置
+- Save data locally and reopen previous sessions.
+- 支持本地保存与历史记录读取
+- Light/dark themes and zh-CN / en-US i18n.
+- 支持深浅色主题和中英文国际化
+- Multi-task tabs.
 - 支持多任务标签页
-- Supports document comparison and code editing.
+- Document comparison and code editing.
 - 支持文件对比和代码编辑
 
-## Technology stack  | 技术栈
+## Tech stack | 技术栈
 
-- ZJSON webset url. ZJSON在线网址：https://www.zjson.net
-- JSON fromat algorithm. JSON格式化算法：https://github.com/CN-Tower/format-to-json
-- FrontEnd framewrok and libs. 前端技术选型：`Vite5` + `Vue3` + `Pinia` + `Ant-design-vue` + `Monace-editor`
+- Website | 在线地址：http://json.楠木.cn
+- JSON formatting algorithm | JSON 格式化算法：https://github.com/CN-Tower/format-to-json
+- Built with | 技术选型：`Vite 8` + `Vue 3` + `Pinia 4` + `Ant Design Vue 4` + `TypeScript 7.1.0-beta` + `Monaco Editor`
 
-## Screenshorts | 截图
+## Acknowledgements | 致谢
 
-### JSON formatter | JSON格式化
+- This project is built upon [zjson](https://github.com/CN-Tower/zjson).
+- 本项目基于 [zjson](https://github.com/CN-Tower/zjson) 开发。
+
+## Screenshots | 截图
+
+### JSON formatter | JSON 格式化
 
 ![](/docs/screenshots/light-zjson.png)<br>
 ![](/docs/screenshots/dark-zjson.png)
 
-### Documents comparison | 文件对比
+### Document comparison | 文件对比
 
 ![](/docs/screenshots/light-diff.png)<br>
 ![](/docs/screenshots/dark-diff.png)

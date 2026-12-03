@@ -24,8 +24,7 @@ const i18n = createI18n({
       close: 'Close',
       newTab: 'New Tab',
       header: {
-        zjsTitle: () => 'ZJSON | 转杰森',
-        oldVersion: 'old version',
+        zjsTitle: () => 'ZJSON | 转JSON',
         followSys: 'Follow system',
         keepSelect: 'Keep current',
       },
@@ -88,7 +87,7 @@ const i18n = createI18n({
       },
     },
     zh: {
-      zjson: '转杰森',
+      zjson: '转JSON',
       compare: '对比',
       clear: '清空',
       copy: '复制',
@@ -101,8 +100,7 @@ const i18n = createI18n({
       close: '关闭',
       newTab: '新建',
       header: {
-        zjsTitle: () => '转杰森 | ZJSON',
-        oldVersion: '回到旧版',
+        zjsTitle: () => 'JSON工具',
         followSys: '跟随系统',
         keepSelect: '保持选择',
       },
